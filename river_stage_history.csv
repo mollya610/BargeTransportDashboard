@@ -9659,7 +9659,8 @@ date,gage,stage
 2026-12-19,Greenville,29.29
 2026-12-20,Greenville,28.45
 2026-12-21,Greenville,28.03
-2026-12-22,Greenville,27.48
+2026-12-22,Greenville,27.27
+2026-12-23,Greenville,27.43
 2000-01-01,Memphis,-8.5
 2000-01-02,Memphis,-9.0
 2000-01-03,Memphis,-9.2
@@ -19325,7 +19326,8 @@ date,gage,stage
 2026-12-19,Memphis,12.87
 2026-12-20,Memphis,12.74
 2026-12-21,Memphis,12.38
-2026-12-22,Memphis,11.9
+2026-12-22,Memphis,11.67
+2026-12-23,Memphis,11.35
 2000-01-01,St. Louis,1.11
 2000-01-02,St. Louis,1.89
 2000-01-03,St. Louis,2.97
@@ -29061,3 +29063,4 @@ date,gage,stage
 2026-12-20,St. Louis,4.11
 2026-12-21,St. Louis,4.91
 2026-12-22,St. Louis,3.82
+2026-12-23,St. Louis,2.4
